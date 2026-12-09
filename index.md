@@ -16,7 +16,7 @@ features:
     link: /installation/install
     linkText: Learn more
   - title: Gameplay
-    link: /gameplay/
+    link: /gameplay/overview
     linkText: Learn more
   - title: For Contributors
     link: /contribute/contribute

@@ -22,24 +22,11 @@ export default defineConfig({
         logo: '/logo.png',
         nav: [
             { text: 'Install', link: '/installation/install' },
-            { text: 'Gameplay', link: '/gameplay/' },
+            { text: 'Gameplay', link: '/gameplay/overview' },
             { text: 'Contribute', link: '/contribute/contribute' },
         ],
 
         sidebar: {
-            '/gameplay/': [
-                {
-                    text: 'Gameplay',
-                    items: [
-                        { text: 'Overview', link: '/gameplay/' },
-                        { text: 'How matches work', link: '/gameplay/matches' },
-                        { text: 'Ranks and Elo', link: '/gameplay/ranks' },
-                        { text: 'Lobbies', link: '/gameplay/lobbies' },
-                        { text: 'Replays', link: '/gameplay/replays' },
-                        { text: 'Tips and Tricks', link: '/gameplay/tips' }
-                    ]
-                }
-            ],
             '/': [
                 {
                     text: 'Getting started',
@@ -51,12 +38,14 @@ export default defineConfig({
                 {
                     text: 'Gameplay',
                     items: [
-                        { text: 'Overview', link: '/gameplay/' },
+                        { text: 'Overview', link: '/gameplay/overview' },
                         { text: 'How matches work', link: '/gameplay/matches' },
                         { text: 'Ranks and Elo', link: '/gameplay/ranks' },
+                        { text: 'Casual', link: '/gameplay/casual' },
                         { text: 'Lobbies', link: '/gameplay/lobbies' },
                         { text: 'Replays', link: '/gameplay/replays' },
-                        { text: 'Tips and Tricks', link: '/gameplay/tips' }
+                        { text: 'Tips and Tricks', link: '/gameplay/tips' },
+                        { text: 'Resources', link: '/gameplay/resources' }
                     ]
                 },
                 {

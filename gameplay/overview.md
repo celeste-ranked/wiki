@@ -10,5 +10,8 @@ This makes Celeste Ranked similar to a system like Osu! Ranked, where maps and t
 
 - [How matches work](/gameplay/matches): queueing, generation, finishing
 - [Ranks and Elo](/gameplay/ranks): tiers, placements, rating
+- [Casual](/gameplay/casual): practicing a map without the pressure of ranked ladder
 - [Lobbies](/gameplay/lobbies): playing with a specific person
 - [Replays](/gameplay/replays): recording and watching runs
+- [Tips and Tricks](/gameplay/tips): general tips and tricks for improving
+- [Resources](/gameplay/resources): resources for improving
