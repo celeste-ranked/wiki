@@ -31,7 +31,7 @@ Head to head forces 2 players, solo forces 1.
 
 ## Points
 
-A points lobby follows an F1 style scoreing system for each map by finishing order:
+A points lobby follows an F1 style scoring system for each map by finishing order:
 
 | Place | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th |
 |---|---|---|---|---|---|---|---|---|---|---|
